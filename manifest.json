@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "abiVersion": 1,
+  "id": "polygon",
+  "name": "Polygon",
+  "ticker": "POL",
+  "version": "0.1.5",
+  "kind": "account",
+  "networkId": "polygon-mainnet",
+  "decimals": 18,
+  "capabilities": [
+    "derive",
+    "validate",
+    "snapshot",
+    "nodeRequest",
+    "assets",
+    "importAsset",
+    "setAssetVisibility",
+    "prepareTransfer",
+    "send"
+  ],
+  "runtime": {
+    "type": "javascript",
+    "entry": "load.cjs",
+    "binaryPlatforms": {
+      "linux-x64": "altbase_polygon.so",
+      "win32-x64": "altbase_polygon.dll"
+    }
+  },
+  "icon": "icon.png"
+}

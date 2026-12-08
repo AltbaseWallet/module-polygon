@@ -4,7 +4,7 @@
   "id": "polygon",
   "name": "Polygon",
   "ticker": "POL",
-  "version": "0.1.5",
+  "version": "0.1.8",
   "kind": "account",
   "networkId": "polygon-mainnet",
   "decimals": 18,

@@ -24,7 +24,9 @@
     "entry": "load.cjs",
     "binaryPlatforms": {
       "linux-x64": "altbase_polygon.so",
-      "win32-x64": "altbase_polygon.dll"
+      "win32-x64": "altbase_polygon.dll",
+      "darwin-x64": "altbase_polygon.dylib",
+      "darwin-arm64": "altbase_polygon.dylib"
     }
   },
   "icon": "icon.png"
